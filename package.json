@@ -23,12 +23,12 @@
     "css:newsletter": "tailwindcss -i assets/css/newsletter-photos.css -o assets/css/newsletter-photos.generated.css --minify"
   },
   "devDependencies": {
-    "@netlify/functions": "^6.1.1",
+    "@netlify/functions": "^6.1.2",
     "@tailwindcss/cli": "^4.3.5",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "less": "^4.9.1",
     "tailwindcss": "^4.3.5",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "author": "Batjargal Batbold",
   "license": "MIT",
